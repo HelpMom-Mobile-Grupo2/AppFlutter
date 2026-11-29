@@ -91,17 +91,27 @@ const _sections = [
         'responsable de las decisiones que se tomen solo a partir de la app.',
   ),
   _TermsSection(
-    '11. Cambios en la app o en estos términos',
+    '11. Nuestro compromiso ético',
+    'El equipo desarrolla HelpMom siguiendo el Código de Ética de Ingeniería '
+        'de Software de ACM/IEEE y el Código de Ética del Colegio de Ingenieros '
+        'del Perú (CIP). Priorizamos la salud, la seguridad y la privacidad de '
+        'la gestante y de su acompañante por encima de cualquier otro interés, '
+        'somos honestos sobre las limitaciones de la app (es una simulación), no '
+        'recolectamos más datos de los necesarios y documentamos el proceso de '
+        'desarrollo de forma transparente en GitHub.',
+  ),
+  _TermsSection(
+    '12. Cambios en la app o en estos términos',
     'Podemos cambiar la app y estos términos. Si el cambio es importante, te '
         'pediremos que vuelvas a aceptarlos dentro de la app.',
   ),
   _TermsSection(
-    '12. Ley aplicable',
+    '13. Ley aplicable',
     'Estos términos se rigen por las leyes de la República del Perú, '
         'incluida la Ley N.° 29733, Ley de Protección de Datos Personales.',
   ),
   _TermsSection(
-    '13. Contacto',
+    '14. Contacto',
     'Equipo HelpMom-Mobile-Grupo2, curso "Aplicaciones para dispositivos '
         'móviles", UPC. Puedes hacer tus consultas a través del docente del '
         'curso.',
