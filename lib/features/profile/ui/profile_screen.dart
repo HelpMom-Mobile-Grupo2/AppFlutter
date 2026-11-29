@@ -44,7 +44,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
       await cubit.setMotherPhone(result);
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Teléfono actualizado')),
+        SnackBar(
+          content: Text(
+            result.isEmpty ? 'Teléfono eliminado' : 'Teléfono actualizado',
+          ),
+        ),
       );
     }
   }
