@@ -40,7 +40,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
       builder: (_) => _PhoneDialog(motherName: motherName, initial: current),
     );
     // null = canceló; '' = borró el número.
-    if (result != null) await cubit.setMotherPhone(result);
+    if (result != null) {
+      await cubit.setMotherPhone(result);
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Teléfono actualizado')),
+      );
+    }
   }
 
   Future<void> _confirmLogout() async {
